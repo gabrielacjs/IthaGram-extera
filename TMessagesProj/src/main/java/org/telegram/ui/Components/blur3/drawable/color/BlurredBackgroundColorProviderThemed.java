@@ -102,8 +102,8 @@ public class BlurredBackgroundColorProviderThemed implements BlurredBackgroundCo
             strokeColorBottom = 0x14FFFFFF;
             shadowColor = 0;
         } else {
-            strokeColorTop = 0xFFFFFFFF;
-            strokeColorBottom = 0xFFFFFFFF;
+            strokeColorTop = 0x30FFFFFF; // IthaGram: borde blanco sutil en temas claros (antes sólido)
+            strokeColorBottom = 0x18FFFFFF;
             shadowColor = 0x20000000; //0x19000000;
         }
     }
